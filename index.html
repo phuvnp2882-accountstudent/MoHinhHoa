@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Mô hình Gaussian Plume</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <script>
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.textContent = '❄';
+
+    // Kích thước random
+    snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+
+    // Vị trí ngang ngẫu nhiên
+    snowflake.style.left = Math.random() * 100 + 'vw';
+
+    // Thời gian rơi ngẫu nhiên (7–15 giây)
+    const fallDuration = Math.random() * 8 + 7;
+    snowflake.style.animationDuration = fallDuration + 's';
+
+    // Độ xoay random
+    snowflake.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+    document.body.appendChild(snowflake);
+
+    // Xóa tuyết sau khi rơi xong tránh đầy RAM
+    setTimeout(() => {
+        snowflake.remove();
+    }, fallDuration * 1000);
+}
+
+// Tạo nhiều bông tuyết liên tục (mỗi 150ms)
+setInterval(createSnowflake, 150);
+</script>
+
+    <div class="container">
+        <!-- Nền với hiệu ứng blur -->
+        <div class="background">
+            <div class="blur-overlay"></div>
+            <div class="geometric-shape shape-1"></div>
+            <div class="geometric-shape shape-2"></div>
+            <div class="geometric-shape shape-3"></div>
+        </div>
+        
+        <!-- Form đăng nhập -->
+        <div class="login-container">
+            <header class="header">
+                <h1 class="title">Mô hình Gaussian Plume</h1>
+                <div class="subtitle">Nhóm 3</div>
+            </header>
+            
+            <main class="login-form">
+                <div class="form-header">
+                    <h2><i class="fas fa-user-circle"></i>ĐĂNG NHẬP HỆ THỐNG</h2>
+                </div>
+                
+                <form id="loginForm">
+                    <div class="input-group">
+                        <label for="mssv">
+                            <i class="fas fa-id-card"></i> MSSV
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="text" id="mssv" name="mssv" placeholder="Nhập MSSV của bạn" required autofocus>
+                            <i class="fas fa-user input-icon"></i>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="login-btn" id="loginBtn">
+                        <i class="fas fa-sign-in-alt"></i> Đăng nhập
+                        <span class="loading-spinner" id="loadingSpinner"></span>
+                    </button>
+                    
+                    <div class="message" id="message"></div>
+                </form>
+            </main>
+            
+            <footer class="footer">
+                <p class="copyright">&copy; 2025 Mô hình Gaussian Plume - Nhóm 3</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

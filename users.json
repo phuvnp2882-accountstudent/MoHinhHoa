@@ -1,0 +1,436 @@
+{
+  "users": [
+    {
+      "mssv": "23290003",
+      "name": "Vũ Tiến Dũng",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290054",
+      "name": "Nguyễn Duy Sơn",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290022",
+      "name": "Cao Quốc Đạt",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290055",
+      "name": "Vũ Nam Sơn",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290005",
+      "name": "Nguyễn Bảo Nhả Linh",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290013",
+      "name": "Bồ Nguyễn Kim Thuý",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290072",
+      "name": "Phan Thuỳ Cát Thy",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290045",
+      "name": "Nguyễn Thị Yến Nhi",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290065",
+      "name": "Nguyễn Anh Thư",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290050",
+      "name": "Lâm Toàn Phúc",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290063",
+      "name": "Bùi Ngọc Minh Thư",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290070",
+      "name": "Hồ Thị Bích Thuỷ",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290067",
+      "name": "Phạm Ngọc Anh Thư",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290089",
+      "name": "Trần Thị Phương Vi",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290071",
+      "name": "Đỗ Thị An Thuyên",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290010",
+      "name": "Thân Tấn Tài",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290052",
+      "name": "Phạm Huỳnh Trúc Phương",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290080",
+      "name": "Lý Tiểu Hoa Trúc",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290008",
+      "name": "Nguyễn Thị Minh Như",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290014",
+      "name": "Đặng Thị Ngọc Trâm",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290053",
+      "name": "Nguyễn Đỗ Anh Quyên",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290061",
+      "name": "Bùi Lý Vân Thư",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290069",
+      "name": "Trịnh Thị Ngọc Thuỳ",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290047",
+      "name": "Nguyễn Ngọc Như",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290092",
+      "name": "Dương Trúc Vy",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290088",
+      "name": "Huỳnh Khánh Vân",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290087",
+      "name": "Nguyễn Phương Uyên",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290024",
+      "name": "Nguyễn Khánh Du",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290032",
+      "name": "Cù Thị Mai Hậu",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290081",
+      "name": "Phạm Thị Thanh Trúc",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290031",
+      "name": "Huỳnh Minh Hào",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290036",
+      "name": "Lê Thái Huy",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290037",
+      "name": "Lữ Đình Cát Huy",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290073",
+      "name": "Lê Quang Tiến",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290082",
+      "name": "Hồ Văn Trường",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290049",
+      "name": "Lê Hồng Nữ",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290048",
+      "name": "Nguyễn Hồng Nhung",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290012",
+      "name": "Huỳnh Anh Thư",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290034",
+      "name": "Phạm Trần Hạnh Huệ",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290076",
+      "name": "Lê Minh Toàn",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290016",
+      "name": "Phan Thúy An",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290017",
+      "name": "Đoàn Nguyễn Ngọc Anh",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290018",
+      "name": "Lê Trần Ngọc Anh",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290029",
+      "name": "Nguyễn Khánh Đan Hạ",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290093",
+      "name": "Cao Như Ý",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290006",
+      "name": "Nguyễn Hoàng Long",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23230023",
+      "name": "Trần Thành Đạt",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290079",
+      "name": "Phạm Minh Trí",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290084",
+      "name": "Trương Thanh Tuấn",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290091",
+      "name": "Lê Vũ Thế Vinh",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290025",
+      "name": "Hoàng Thái Thuỳ Dương",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290066",
+      "name": "Phạm Huỳnh Anh Thư",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290074",
+      "name": "Nguyễn Anh Tiến",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290077",
+      "name": "Hà Thị Quế Trân",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290002",
+      "name": "Nguyễn Lê Chánh",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290009",
+      "name": "Nguyễn Thị Như Phương",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290028",
+      "name": "Trương Thị Thu Hà",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290035",
+      "name": "Hồ Duy Hưng",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290085",
+      "name": "Đỗ Nguyễn Ngọc Tuyên",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290043",
+      "name": "Nguyễn Văn Nhất",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290044",
+      "name": "Ngô Phạm Tuyết Nhi",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290064",
+      "name": "Lê Ngọc Anh Thư",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290075",
+      "name": "Trần Minh Tiền",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290090",
+      "name": "Vũ Thị Tường Vi",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290042",
+      "name": "Trần Hồng Ngọc",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290020",
+      "name": "Huỳnh Thị Thu Ba",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290059",
+      "name": "Đặng Thị Cẩm Thi",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290083",
+      "name": "Nguyễn Anh Tuấn",
+      "class": "23QMT",
+      "role": "Thành viên nhóm 3"
+    },
+    {
+      "mssv": "23290007",
+      "name": "Nguyễn Lê Quỳnh My",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290033",
+      "name": "Trần Minh Hiểu",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290001",
+      "name": "Nguyễn Hoàng Giáng Ân",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    },
+    {
+      "mssv": "23290046",
+      "name": "Trương Nguyễn Yến Nhi",
+      "class": "23QMT",
+      "role": "Thành viên trong lớp"
+    }
+  ]
+}

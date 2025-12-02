@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính Gaussian Plume - Nhóm 3</title>
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-wrapper">
+            <!-- Header -->
+            <header class="calculator-header">
+                <h1 class="title"><i class="fas fa-wind"></i> Máy tính Gaussian Plume</h1>
+            </header>
+            
+            <!-- User Info -->
+            <div class="user-info" id="userInfo">
+                <div class="user-details">
+                    <h3 id="userName">Đang tải thông tin...</h3>
+                    <p>MSSV: <span id="userMSSV">-</span> | Thuộc: <span id="userClass">-</span> | Vai trò: <span id="userRole">-</span></p>
+                </div>
+            <button id="logoutBtn" class="logout-btn">
+        <i class="fas fa-sign-out-alt"></i> Đăng xuất
+    </button>
+            </div>
+            
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab active" data-tab="input"><i class="fas fa-edit"></i> Nhập thông số</button>
+                <button class="tab" data-tab="results"><i class="fas fa-chart-bar"></i> Kết quả tính toán</button>
+                <button class="tab" data-tab="graph"><i class="fas fa-chart-line"></i> Biểu đồ đường</button>
+            </div>
+            
+            <!-- Input Tab -->
+            <div class="tab-content active" id="input-tab">
+                <div class="input-section">
+                    <h3><i class="fas fa-industry"></i> Thông số nguồn thải</h3>
+                    <div class="input-grid">
+                        <div class="input-group">
+                            <label><i class="fas fa-mountain"></i> Chiều cao ống khói (h<sub>s</sub>)</label>
+                            <input type="number" id="stackHeight" value="100" step="1" min="10" max="500">
+                            <span class="unit">m</span>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-arrow-up"></i> Độ nâng của vệt khói (Δh)</label>
+                            <input type="number" id="plumeRise" value="20" step="1" min="0" max="200">
+                            <span class="unit">m</span>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-weight"></i> Tải lượng khí thải (M)</label>
+                            <input type="number" id="emissionRate" value="100" step="0.01" min="0.01" max="10">
+                            <span class="unit">g/s</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="input-section">
+                    <h3><i class="fas fa-wind"></i> Thông số khí tượng</h3>
+                    <div class="input-grid">
+                        <div class="input-group">
+                            <label><i class="fas fa-tachometer-alt"></i> Vận tốc gió tại 10m (u₁₀)</label>
+                            <input type="number" id="windSpeed10m" value="6" step="0.1" min="0.1" max="20">
+                            <span class="unit">m/s</span>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-layer-group"></i>Lớp ổn định</label>
+                            <select id="stabilityClass">
+                                <option value="A">A</option>
+                                <option value="B">B</option>
+                                <option value="C">C</option>
+                                <option value="D" selected>D</option>
+                                <option value="E">E</option>
+                                <option value="F">F</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-city"></i> Loại khu vực</label>
+                            <select id="areaType">
+                                <option value="rural">Nông thôn</option>
+                                <option value="urban">Thành phố</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-ruler"></i> Khoảng cách từ nguồn (x)</label>
+                            <input type="text" id="distances" value="1000, 2000, 3000, 4000, 5000" placeholder="Nhập các khoảng cách, cách nhau bằng dấu phẩy">
+                            <span class="unit">m</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="calc-btn primary" id="calculateBtn">
+                        <i class="fas fa-calculator"></i> Tính toán
+                    </button>
+                </div>
+                
+                <div class="loading" id="loading">
+                    <div class="loading-spinner"></div>
+                    <p>Đang tính toán khuếch tán Gaussian...</p>
+                </div>
+            </div>
+            
+            <!-- Results Tab -->
+            <div class="tab-content" id="results-tab">
+                <div class="results-section">
+                    <h3><i class="fas fa-chart-bar"></i> Kết quả tính toán</h3>
+                    <div id="resultsContainer">
+                        <p style="text-align: center; color: #666; padding: 40px;">
+                            <i class="fas fa-calculator fa-2x"></i><br><br>
+                            Nhấn nút "Tính toán" để xem kết quả
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Graph Tab -->
+            <div class="tab-content" id="graph-tab">
+                <div class="chart-container">
+                    <div id="concentrationChart"></div>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+    <script src="calculator.js"></script>
+</body>
+</html>
